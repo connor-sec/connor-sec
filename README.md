@@ -15,5 +15,3 @@ I build the tools I wish I'd had on past engagements, then share them so you don
 - [Dual Clock](https://github.com/connor-sec/BusyBar-Dual-Clock): local time and UTC on a BUSY Bar
 
 For authorized security testing, training, and research only.
-
-[connorhaft.com](https://connorhaft.com) · [LinkedIn](https://www.linkedin.com/in/connorhaft/)
