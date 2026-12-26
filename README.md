@@ -1,6 +1,6 @@
 ### Connor
 
-Physical pen tester & social engineer · CISSP · Vice Chair, [TOOOL](https://toool.us). I build offline tools for authorized red teaming.
+Physical pen tester & social engineer · CISSP · Vice Chair, [TOOOL](https://toool.us). Offline tools for authorized red teaming.
 
 I build the tools I wish I'd had on past engagements, then share them so you don't have to.
 
