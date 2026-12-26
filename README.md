@@ -2,15 +2,17 @@
 
 Physical pen tester & social engineer · CISSP · Vice Chair, [TOOOL](https://toool.us). I build offline tools for authorized red teaming.
 
-Most of what I build is a single offline file that still works on a laptop or USB stick when there's no internet on-site.
+I build the tools I wish I'd had on past engagements, then share them so you don't have to.
 
-**Projects**
-- [RFID Rodeo](https://github.com/connor-sec/RFID_Rodeo): offline Wiegand & smart-card format calculator with Proxmark and Flipper output
-- [rfid-rodeo-flipper](https://github.com/connor-sec/rfid-rodeo-flipper): Flipper Zero companion to RFID Rodeo that turns a saved LFRFID dump into a Proxmark3 clone command
-- [Exif Exorcist](https://github.com/connor-sec/Exif_Exorcist): strip metadata from images, PDFs, Office docs and media, in your browser
-- [ethical-docs](https://github.com/connor-sec/ethical-docs): offline invoice & work-order generators for authorized engagements
-- [bait-intentions](https://github.com/connor-sec/bait-intentions): USB Rubber Ducky payload for honest USB drop tests
+**Red team tools**
+- [RFID Rodeo](https://github.com/connor-sec/RFID_Rodeo): offline Wiegand & smart-card format calculator, plus a Flipper Zero app that turns a saved LFRFID dump into a Proxmark3 clone command · [download](https://github.com/connor-sec/RFID_Rodeo/releases/latest)
+- [Exif Exorcist](https://github.com/connor-sec/Exif_Exorcist): strip metadata from images, PDFs, Office docs and media, offline in your browser · [download](https://github.com/connor-sec/Exif_Exorcist/releases/latest)
+- [ethical-docs](https://github.com/connor-sec/ethical-docs): offline invoice & work-order generators for authorized engagements · [download](https://github.com/connor-sec/ethical-docs/releases/latest)
+- [Bait Intentions](https://github.com/connor-sec/bait-intentions): USB Rubber Ducky payload for honest USB drop tests that opens security awareness training, not a shell · [download](https://github.com/connor-sec/bait-intentions/releases/latest)
 - [FrankenVish](https://github.com/connor-sec/FrankenVish): hardware bill of materials for my vishing device
+
+**Also**
+- [Dual Clock](https://github.com/connor-sec/BusyBar-Dual-Clock): local time and UTC on a BUSY Bar
 
 For authorized security testing, training, and research only.
 
