@@ -12,6 +12,7 @@ I build the tools I wish I'd had on past engagements, then share them so you don
 - [FrankenVish](https://github.com/connor-sec/FrankenVish): hardware bill of materials for my vishing device
 
 **Also**
+- [OLRS](https://github.com/connor-sec/Objective-Locksport-Rating-System): work in progress that scores how hard a lock is to pick from its published construction, not votes. Scores are provisional
 - [Dual Clock](https://github.com/connor-sec/BusyBar-Dual-Clock): local time and UTC on a BUSY Bar
 
 For authorized security testing, training, and research only.
